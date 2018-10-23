@@ -1,3 +1,3 @@
 Welcome to the DQL-Tester-FX wiki!
 
-Commands
+* [Maven commands](https://github.com/HetBenkt/DQL-Tester-FX/wiki/Maven-commands)

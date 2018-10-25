@@ -1,3 +1,4 @@
+These commands are used to add the missing DFC libraries to you local maven repository (As they not available from any remote repository). Make sure you have downloaded the libraries from the [OpenText My Support](https://mysupport.opentext.com/)
 * mvn install:install-file -Dfile=dfc.jar -DgroupId=com.documentum -DartifactId=dfc -Dversion=16.4.0000.0185 -Dpackaging=jar
 * mvn install:install-file -Dfile=aspectjrt.jar -DgroupId=org.aspectj -DartifactId=tools -Dversion=1.8.10 -Dpackaging=jar
 * mvn install:install-file -Dfile=commons-lang-2.4.jar -DgroupId=org.apache -DartifactId=commons-lang -Dversion=2.4 -Dpackaging=jar

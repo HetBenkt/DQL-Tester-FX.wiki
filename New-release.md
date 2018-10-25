@@ -5,5 +5,5 @@ These are the basic steps for creating a new release
 * Do a Maven clean package `mvn clean package`
 * Test the functionality
 * Commit and push `git commit` & `git push`
-* Create a new release (https://github.com/HetBenkt/DQL-Tester-FX/releases)
+* Create a new release [Releases](https://github.com/HetBenkt/DQL-Tester-FX/releases)
 * Upload the new JAR file as resource to this release

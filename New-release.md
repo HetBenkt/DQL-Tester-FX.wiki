@@ -1,4 +1,4 @@
-These are the basic steps on creating a new release
+These are the basic steps for creating a new release
 * Pull all the latest commits `git pull`
 * Update version tag in pom.xml `<version>v0.1-alpha</version>`
 * Create a source control version tag `git tag -a v0.1-alpha -m "comment"`

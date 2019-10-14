@@ -1,1 +1,1 @@
-* 
+Shortcut keys

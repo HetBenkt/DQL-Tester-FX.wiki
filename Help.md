@@ -1,1 +1,1 @@
-Help
+Welcome to the user help page for 'DQL Tester FX'. We asume you are already able to run the tool by itself. Not? please get it started from this [page](https://github.com/HetBenkt/DQL-Tester-FX)

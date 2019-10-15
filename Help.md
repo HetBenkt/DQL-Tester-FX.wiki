@@ -3,7 +3,7 @@ Welcome to the user help page for 'DQL Tester FX'. We asume you are already able
 Below is an overview of all the available use-cases with a small description
 
 ## The first screen after starting up
-![mail_001](/images/main_screen.png)
+[[/images/main_screen.png]]
 
 ## Login procedure
 

@@ -1,4 +1,4 @@
-Welcome to the user help page for 'DQL Tester FX'. We asume you are already able to run the tool by itself. Not? please get it started from this [page](https://github.com/HetBenkt/DQL-Tester-FX)
+Welcome to the user help page for 'DQL Tester FX'. We assume you are already able to run the tool by itself. Not? please get it started from this [page](https://github.com/HetBenkt/DQL-Tester-FX)
 Make sure you have your Documentum Repository up and running and make sure you have your `dfc.properties` in config folder properly configured as described on page already mentioned.
 
 Below is an overview of all the available use-cases with a small description
@@ -17,7 +17,7 @@ From top to bottom we see these items
 * **'Result panel'** where the output of an executed DQL statement will be shown.
 * **'DQL/SQL Statement'** where you can add queries that can be executed with the 'ReadQuery' button (when connected!)
 * **'History dropdown'** boxes where the last executed queries are saved for reusability (This information is also saved in a file called `history.json` is the folder from where you executed the tool)
-  * In these dropdown you can delete the saved statements and mark them as 'favorites' to be found in the second drop-down
+  * In these dropdowns you can delete the saved statements and mark them as 'favorites' to be found in the second drop-down
 * **'Button panel'** with the next buttons available
   * **'ReadQuery'** will execute the query
   * *'Flush Cache' is not doing anything at the moment!*
@@ -31,11 +31,11 @@ The first action (if not connected already) is to **'Connect' to your Documentum
 
 ## Login procedure
 
-After click the 'Connect' button you get the next screen
+After clicking the 'Connect' button you get the next screen
 
 [[/images/login_screen.png]]
 
-Select you repository and provide the login credentials. When done you can click the **'Connect'** button. Also the  `<Enter>` key can be used for faster login.
+Select your repository and provide the login credentials. When done you can click the **'Connect'** button. Also, the  `<Enter>` key can be used for faster login.
 
 After the credential fields you have the option the select the **'Secure mode'** where you can switch between 'Native' and 'Secure'. This overrules the default from the `dfc.properties` file.
 
@@ -43,11 +43,11 @@ After the credential fields you have the option the select the **'Secure mode'**
 
 **'Cancel'** will get you back to the main screen
 
-ServerMap will show you information like this
+'ServerMap' will show you information like this
 
 [[/images/servermap_screen.png]]
 
-Connection Broker Map will show you information like this
+'Connection Broker Map' will show you information like this
 
 [[/images/brokermap_screen.png]]
 
@@ -83,7 +83,7 @@ You can **'double click' on an r_object_id** in the dump text to get a new 'Get 
 
 To **search in the dump text** fill in a search term in the field and use the 'Find', 'Next >', 'Previous <' and 'Case Sensitive' marking to jump to the proper result in the text.
 
-*The 2 mark options 'Use API...' and 'Filter Attributes...' are not functional at the moment*
+*The 2 options 'Use API...' and 'Filter Attributes...' are not functional now*
 
 **'Exit'** will bring you back to the main screen
 
@@ -142,7 +142,7 @@ A right-click on the object gives a **context menu** with the available actions 
 
 [[/images/browsercontextmenu_screen.png]]
 
-***Note the the good old `<F3>` key to find an object in the tree is also made available!***
+***Note the good old `<F3>` key to find an object in the tree is also made available!***
 
 3 options to mark:
 
@@ -175,9 +175,9 @@ These are the actions that can be applied:
 
     [[/images/deleteobject_screen.png]]
 
-  * **'Versions and renditions'** shows the same information when you select the actions from 'Browse Repository' module
+  * **'Versions and renditions'** show the same information when you select the actions from 'Browse Repository' module
 
-  * **'Describe Object'** only available on dm_type and dm_relation result items and shows the same information as the 'Describe Object' module
+  * **'Describe Object'** only available on 'dm_type' and 'dm_relation' result items and shows the same information as the 'Describe Object' module
 
   * **'Checkout/Check-in/Cancel checkout'** executes the same action when you select the actions from 'Browse Repository' module
 
@@ -199,7 +199,7 @@ This is an action from the result list context menu. When selected you get this 
 
 [[/images/generateapi_screen.png]]
 
-You need to fill an API Template based an available variables from the result that are shown in the bottom list.
+You need to fill an API Template based on variables from the result that are shown in the bottom list.
 
 So, an input like this
 
@@ -219,7 +219,7 @@ my test title
 save,c,0912d59180000787
 ```
 
-By default it generates the script based on the current selected object ID. The mark 'Per result item' will generate the script for all the items in the result. So, with 2 items in the result the output (with the same example) will look like this
+By default, it generates the script based on the current selected object ID. The mark 'Per result item' will generate the script for all the items in the result. So, with 2 items in the result the output (with the same example) will look like this
 
 ```bash
 dump,c,0912d59180000786
@@ -234,15 +234,53 @@ save,c,0912d59180000787
 
 ## Administration -> Manage Users
 
+This module lets you edit the 'dm_user' objects in more detail.
+
 [[/images/manageusers_screen.png]]
+
+When you select a user, the fields are filled in for you to change.
+
+This list can be filtered by the top-left textbox and the total number of users in the list is shown in the left-bottom number.
+
+Available buttons:
+
+* **'Exit'** brings you back to the main screen
+* **'Update'** is only available once a field is updated for the current selected user
+* **'Export User'** generates an API script based on the current selected user data
+* *'New User', 'Delete User', 'Copy User' and 'Refresh' are not functional yet*
 
 ## Administration -> Manage Jobs
 
+This module lets you edit the 'dm_job' objects in more detail.
+
 [[/images/managejobs_screen.png]]
+
+When you select a job, the fields are filled in for you to change.
+
+This list can be filtered by the top-left dropdown and the total number of jobs in the list is shown in the left number.
+
+Available buttons:
+
+* **'Exit'** brings you back to the main screen
+* **'Update'** is only available once a field is updated for the current selected job
+* **'Refresh'** will refresh the list when new jobs are available
+* *'New Job', 'Export Job', 'Delete Job' and 'Copy Job' are not functional yet*
+
+***Note the nice feature to 'Watch a job' for running. Mark the 'Run After Update', 'Update' the job and then mark the 'Watch Job' option!***
 
 ## Administration -> Manage Workflows
 
+This module lets you view 'dm_workflow' instances in more detail.
+
 [[/images/manageworkflows_screen.png]]
+
+By default, all the 'dm_workflow' instances are shown with the process variable (if applicable), packages, attachments and errors in the several tabs. Select a row in the workflow result table to get more data.
+
+You can filter for the 'Today workflows', 'All workflows' or the 'Paused workflows'.
+
+There is a mark 'Monitor' that puts the screen into a **'Watch mode'** so the list will be refreshed based on the current filter settings.
+
+With the 2 filter boxes you can filter out the flows by 'supervisor_name', 'object_name' or 'r_object_id'.
 
 ## Info -> Show Current Sessions...
 
@@ -262,7 +300,7 @@ It will enable SQL trace that will be traced in the repository log
 
 `[DM_SERVER_I_TRACING_ENABLED_GLOBAL]info:  "Tracing type: 'sqltrace'"`
 
-## Special -> Diable SQL Trace
+## Special -> Disable SQL Trace
 
 It will enable SQL trace that will be traced in the repository log
 

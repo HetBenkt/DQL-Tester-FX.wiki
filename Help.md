@@ -152,26 +152,132 @@ A right-click on the object gives a **context menu** with the available actions 
 
 ## Tools -> Export results
 
-When you have a result available in the result panel of the main screen you can choose this option and export the result to a .csv file. This the comma-separated data that can be represented in your own favorite tool like for example Excel.
+When you have a result available in the result panel of the main screen you can choose this option and export the result to a .csv file. This is comma-separated data that can be represented in your own favorite tool like for example Excel.
 
 ## Context menu on 'result' panel
 
+A right click on the result list gives you the next context menu
+
+[[/images/resultcontextmenu_screen.png]]
+
+These are the actions that can be applied:
+
+* Content related
+
+  * **'Open Content'** downloads the content in the temp directory and opens the file directly
+  * **'Export Content'** saves the content on your local machine in the temp directory `C:\Users\your_name\AppData\Local\Temp`
+
+* Object related
+
+  * **'Get Attributes'** gives a dump of all the properties for the object ID
+
+  * **'Destroy Object'** deletes the object for that object ID from the repository with a confirmation message
+
+    [[/images/deleteobject_screen.png]]
+
+  * **'Versions and renditions'** shows the same information when you select the actions from 'Browse Repository' module
+
+  * **'Describe Object'** only available on dm_type and dm_relation result items and shows the same information as the 'Describe Object' module
+
+  * **'Checkout/Check-in/Cancel checkout'** executes the same action when you select the actions from 'Browse Repository' module
+
+* Result related
+
+  * **'Export results'** calls the module 'Export results' and exports the result to a CSV file
+
+  * **'Generate API script'** is described in a separate use-case in the next section
+
+  * **'Properties'** is showing the column information for the selected cell
+
+    [[/images/propertiescolumn_screen.png]]
+
+  * **'Clipboard actions'** can be used to copy a cell value, row value or all the data in the result
+
+## Generate API script
+
+This is an action from the result list context menu. When selected you get this screen
+
+[[/images/generateapi_screen.png]]
+
+You need to fill an API Template based an available variables from the result that are shown in the bottom list.
+
+So, an input like this
+
+```bash
+dump,c,{r_object_id}
+set,c,object_name
+{title}
+save,c,{r_object_id}
+```
+
+Will result in an output like this which can be directly executed as 'normal' API script
+
+```bash
+dump,c,0912d59180000787
+set,c,object_name
+my test title
+save,c,0912d59180000787
+```
+
+By default it generates the script based on the current selected object ID. The mark 'Per result item' will generate the script for all the items in the result. So, with 2 items in the result the output (with the same example) will look like this
+
+```bash
+dump,c,0912d59180000786
+set,c,object_name
+my second title
+save,c,0912d59180000786
+dump,c,0912d59180000787
+set,c,object_name
+my test title
+save,c,0912d59180000787
+```
+
 ## Administration -> Manage Users
+
+[[/images/manageusers_screen.png]]
 
 ## Administration -> Manage Jobs
 
+[[/images/managejobs_screen.png]]
+
 ## Administration -> Manage Workflows
+
+[[/images/manageworkflows_screen.png]]
 
 ## Info -> Show Current Sessions...
 
+This action will show an overview in the result panel for the current sessions available
+
+[[/images/currentsessions_screen.png]]
+
 ## Info -> Get Last SQL
+
+This action will show you the last executed SQL statement on the database
+
+[[/images/lastsql_screen.png]]
 
 ## Special -> Enable SQL Trace
 
+It will enable SQL trace that will be traced in the repository log
+
+`[DM_SERVER_I_TRACING_ENABLED_GLOBAL]info:  "Tracing type: 'sqltrace'"`
+
 ## Special -> Diable SQL Trace
+
+It will enable SQL trace that will be traced in the repository log
+
+`[DM_SERVER_I_TRACING_DISABLED_GLOBAL]info:  "Tracing type: 'sqltrace'"`
 
 ## Help -> DQL Tester FX Help
 
+Will bring you to this page
+
 ## Help -> Shortcut Keys
 
+Will bring you to the [shortcut keys page](https://github.com/HetBenkt/DQL-Tester-FX/wiki/Shortcut-keys)
+
 ## Help -> About DQL Tester FX
+
+[[/images/about_screen.png.png]]
+
+This panel will show the current version of the tool and some links to useful information like 'What is new', 'Send feedback' and 'License information'

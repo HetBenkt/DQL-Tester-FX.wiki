@@ -278,6 +278,6 @@ Will bring you to the [shortcut keys page](https://github.com/HetBenkt/DQL-Teste
 
 ## Help -> About DQL Tester FX
 
-[[/images/about_screen.png.png]]
+[[/images/about_screen.png]]
 
 This panel will show the current version of the tool and some links to useful information like 'What is new', 'Send feedback' and 'License information'
